@@ -1,3 +1,5 @@
+// Revision note: the delay excuse works because the secret ending became a real place with a bus timetable.
+// Keeping the studio voice flat makes that municipal detail land as the punchline, so the line stays untouched.
 // One Line, One Excuse — entrypoint.
 //
 // The program writes exactly one line to entry.txt and nothing else.
